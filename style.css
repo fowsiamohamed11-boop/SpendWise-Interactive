@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #333;
+}
+
+header {
+    background: #173f35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #173f35;
+}
+
+label {
+    display: block;
+    margin: 12px 0 7px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #218c65;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #176b4d;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #e8f5ee;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#budgetMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#expenseList {
+    list-style: none;
+}
+
+#expenseList li {
+    background: #f3f6fa;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.delete-btn {
+    background: #c0392b;
+    margin: 0;
+    padding: 7px 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #173f35;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
